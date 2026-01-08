@@ -15,7 +15,7 @@ def setup_logging():
         level=logging.INFO,
         format="%(asctime)s %(name)s %(levelname)s %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
-        stream=sys.stderr,
+        stream=sys.stdout,
         force=True,
     )
 
