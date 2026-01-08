@@ -23,7 +23,7 @@ async def main():
     print("🚀 MCP Pinot Client Example")
     print("=" * 40)
 
-    async with Client("http://localhost:8080/mcp") as client:
+    async with Client("http://localhost:8090/mcp") as client:
         print("✓ Connected to MCP Pinot server!")
         print()
 
